@@ -76,6 +76,9 @@ export default function Home() {
               <a className={styles.primaryButton} href="#projects">
                 Explore my projects <span aria-hidden="true">↓</span>
               </a>
+              <a className={styles.textLink} href="#contact">
+                Get in touch <span aria-hidden="true">↓</span>
+              </a>
               <a className={styles.textLink} href="https://github.com/pedrodimarco"
                 target="_blank" rel="noopener noreferrer">
                 GitHub <span aria-hidden="true">↗</span>
