@@ -80,9 +80,12 @@ export default function Layout({
       <footer className={styles.footer}>
         <div className="siteContainer">
           <span>Pedro Di Marco · Montevideo, Uruguay</span>
-          <Link href={home ? "#intro" : "/"}>
-            {home ? "Back to top ↑" : "Home ↑"}
-          </Link>
+          <div className={styles.footerLinks}>
+            <Link href="/privacy">Privacy</Link>
+            <Link href={home ? "#intro" : "/"}>
+              {home ? "Back to top ↑" : "Home ↑"}
+            </Link>
+          </div>
         </div>
       </footer>
     </>
